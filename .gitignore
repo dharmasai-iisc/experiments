@@ -1,0 +1,13 @@
+*.npy
+*.png
+*.jpg
+*.ply
+*.vis
+*.sh
+*.bin
+*.zip
+*.ini
+*.mp4
+*.txt
+*.json
+*.db
